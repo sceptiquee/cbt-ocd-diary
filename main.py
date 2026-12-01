@@ -9,6 +9,7 @@ import os
 import sys
 import tkinter as tk
 from tkinter import filedialog, messagebox
+import webbrowser
 import customtkinter as ctk
 
 from cbt_content import (
@@ -279,7 +280,7 @@ class OCDTherapyApp(ctk.CTk):
 
         # Переключатель темы
         theme_frame = ctk.CTkFrame(self.sidebar, fg_color="transparent")
-        theme_frame.grid(row=11, column=0, padx=16, pady=(0, 16), sticky="ew")
+        theme_frame.grid(row=11, column=0, padx=16, pady=(0, 8), sticky="ew")
 
         ctk.CTkLabel(
             theme_frame,
@@ -303,6 +304,21 @@ class OCDTherapyApp(ctk.CTk):
         cur_mode = ctk.get_appearance_mode()
         self.theme_menu.set(light_lbl if cur_mode == "Light" else dark_lbl)
         self.theme_menu.pack(side="right")
+
+        # Кнопка поддержки автора (DonationAlerts)
+        ctk.CTkButton(
+            self.sidebar,
+            text=self.t("donate_btn"),
+            font=ctk.CTkFont(family="Segoe UI", size=12, weight="bold"),
+            height=30,
+            corner_radius=8,
+            fg_color=COLORS["bg_card"],
+            hover_color=COLORS["sos_accent"],
+            text_color=COLORS["text_main"],
+            border_width=1,
+            border_color=COLORS["border"],
+            command=lambda: webbrowser.open("https://www.donationalerts.com/r/takemegaming"),
+        ).grid(row=12, column=0, padx=16, pady=(0, 14), sticky="ew")
 
     def _change_appearance_mode(self, choice: str) -> None:
         if choice in ("Светлая", "Light"):

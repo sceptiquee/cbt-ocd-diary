@@ -479,6 +479,7 @@ UI_TEXTS = {
         "theme_dark": "Тёмная",
         "theme_light": "Светлая",
         "lang_label": "Язык / Lang:",
+        "donate_btn": "☕ Поддержать автора",
         # Dashboard
         "dash_welcome_title": "Добро пожаловать в твое безопасное пространство КПТ-терапии",
         "dash_welcome_sub": (
@@ -640,6 +641,7 @@ UI_TEXTS = {
         "theme_dark": "Dark",
         "theme_light": "Light",
         "lang_label": "Language:",
+        "donate_btn": "☕ Support the Author",
         # Dashboard
         "dash_welcome_title": "Welcome to your safe space for CBT & ERP therapy",
         "dash_welcome_sub": (

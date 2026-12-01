@@ -8,6 +8,9 @@
     <img src="https://img.shields.io/badge/Python-3.10%2B-3B6E8C?style=flat-square" alt="Python" />
     <img src="https://img.shields.io/badge/Language-RU%20%7C%20EN-52946E?style=flat-square" alt="Languages" />
     <img src="https://img.shields.io/badge/License-MIT-437A5B?style=flat-square" alt="License" />
+    <a href="https://www.donationalerts.com/r/takemegaming">
+      <img src="https://img.shields.io/badge/❤️_Поддержать_проект-DonationAlerts-F57C00?style=flat-square" alt="Donate" />
+    </a>
   </p>
 </div>
 
@@ -79,6 +82,15 @@ Built around evidence-based ERP principles, the app avoids reassurance-seeking t
   pip install -r requirements.txt
   python main.py
   ```
+
+---
+
+## ☕ Поддержать автора / Support the Author
+
+Если это приложение помогло вам в терапии и борьбе с тревогой, вы можете поддержать автора и поблагодарить его по ссылке:  
+*If this app has helped you in your CBT/ERP journey, you can support and thank the author here:*
+
+👉 **[☕ Поддержать через DonationAlerts / Donate via DonationAlerts](https://www.donationalerts.com/r/takemegaming)**
 
 ---
 
